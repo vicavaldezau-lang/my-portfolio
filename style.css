@@ -1,0 +1,88 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f4f4;
+  transition: 0.3s;
+}
+
+header {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  background: #555;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.hero {
+  background: url("https://source.unsplash.com/1200x400/?technology") center/cover;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  background: white;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+img {
+  width: 100%;
+  max-width: 400px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.gallery img {
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+button {
+  padding: 10px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Dark Mode */
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark section {
+  background: #1e1e1e;
+}

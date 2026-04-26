@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valdez vincent project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Final Project</h1>
+  <p>P3 Project</p>
+  <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="home" class="hero">
+  <h2>Valdez Vincent Daine C.</h2>
+  <p>BSIT-SOUTH1 ITE-399</p>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>Im valdez vincent daine c live in cabanatuan city</p>
+  <img src="https://source.unsplash.com/400x250/?student,computer" alt="Student">
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="https://source.unsplash.com/200x150/?coding">
+    <img src="https://source.unsplash.com/200x150/?laptop">
+    <img src="https://source.unsplash.com/200x150/?technology">
+    <img src="https://source.unsplash.com/200x150/?workspace">
+  </div>
+</section>
+
+<section>
+  <h2>Click Feature</h2>
+  <button onclick="showMessage()">Click Me</button>
+  <p id="message"></p>
+</section>
+
+<section>
+  <h2>Current Time</h2>
+  <p id="clock"></p>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Your Name"><br><br>
+    <input type="email" id="email" placeholder="Your Email"><br><br>
+    <textarea id="msg" placeholder="Message"></textarea><br><br>
+    <button type="submit">Submit</button>
+  </form>
+  <p id="formMessage"></p>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 Final Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
